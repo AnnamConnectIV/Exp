@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Food Safety Inspection Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Food Safety Inspection Form</h2>
+
+    <form id="safetyForm">
+
+        <label>Restaurant Name</label>
+        <input type="text" id="restaurant">
+        <span class="error" id="restaurantError"></span>
+
+        <label>Inspector Name</label>
+        <input type="text" id="inspector">
+        <span class="error" id="inspectorError"></span>
+
+        <label>Inspection Date</label>
+        <input type="date" id="date">
+        <span class="error" id="dateError"></span>
+
+        <label>Food Temperature (°C)</label>
+        <input type="number" id="temperature">
+        <span class="error" id="tempError"></span>
+
+        <label>Hygiene Rating</label>
+        <select id="rating">
+            <option value="">Select Rating</option>
+            <option value="Excellent">Excellent</option>
+            <option value="Good">Good</option>
+            <option value="Average">Average</option>
+            <option value="Poor">Poor</option>
+        </select>
+        <span class="error" id="ratingError"></span>
+
+        <button type="submit">Submit Inspection</button>
+
+        <p class="success" id="successMsg"></p>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
